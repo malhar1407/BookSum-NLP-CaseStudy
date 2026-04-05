@@ -1,0 +1,13 @@
+datasets
+transformers
+torch
+rouge-score
+sumy
+nltk
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+sentencepiece
+accelerate
